@@ -2,6 +2,10 @@
 
 Laman web pembelajaran **Pendidikan Kesihatan** bertajuk *Pengurusan Mental dan Emosi*.
 
+🌐 **Buka laman web:** https://weazay.github.io/pengurusan-mental-emosi/
+
+> Laman di atas dikemas kini secara automatik setiap kali ada perubahan di-push ke branch `main` (ambil masa 1–2 minit).
+
 | Tab | Isi |
 |---|---|
 | **Utama** | Penyataan masalah (slaid), Termometer Emosi, 4 Langkah Urus Emosi, Kepentingan |
