@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="600" fill="#f7f8fc"/>
+  <circle cx="720" cy="60" r="120" fill="#7b6cf6" opacity=".12"/>
+  <circle cx="60" cy="560" r="110" fill="#2a9d8f" opacity=".12"/>
+  <text x="400" y="66" text-anchor="middle" font-size="38" font-weight="800" fill="#1f2440">6 Emosi Asas</text>
+  <text x="400" y="100" text-anchor="middle" font-size="18" fill="#646b8a">Semua emosi adalah normal — yang penting cara kita mengurusnya</text>
+
+  <g text-anchor="middle">
+    <!-- Baris 1 -->
+    <g transform="translate(150,200)">
+      <circle r="62" fill="#ffe8a3"/><text y="19" font-size="54">😄</text>
+      <text y="96" font-size="24" font-weight="700" fill="#1f2440">Gembira</text>
+      <text y="122" font-size="15" fill="#646b8a">Rasa seronok &amp; puas</text>
+    </g>
+    <g transform="translate(400,200)">
+      <circle r="62" fill="#cfe0ff"/><text y="19" font-size="54">😢</text>
+      <text y="96" font-size="24" font-weight="700" fill="#1f2440">Sedih</text>
+      <text y="122" font-size="15" fill="#646b8a">Rasa kehilangan / kecewa</text>
+    </g>
+    <g transform="translate(650,200)">
+      <circle r="62" fill="#ffd0c7"/><text y="19" font-size="54">😠</text>
+      <text y="96" font-size="24" font-weight="700" fill="#1f2440">Marah</text>
+      <text y="122" font-size="15" fill="#646b8a">Rasa tidak adil / terganggu</text>
+    </g>
+    <!-- Baris 2 -->
+    <g transform="translate(150,410)">
+      <circle r="62" fill="#e3dcff"/><text y="19" font-size="54">😨</text>
+      <text y="96" font-size="24" font-weight="700" fill="#1f2440">Takut</text>
+      <text y="122" font-size="15" fill="#646b8a">Rasa terancam / bahaya</text>
+    </g>
+    <g transform="translate(400,410)">
+      <circle r="62" fill="#d4f2ec"/><text y="19" font-size="54">😲</text>
+      <text y="96" font-size="24" font-weight="700" fill="#1f2440">Terkejut</text>
+      <text y="122" font-size="15" fill="#646b8a">Sesuatu yang tidak dijangka</text>
+    </g>
+    <g transform="translate(650,410)">
+      <circle r="62" fill="#dff0c8"/><text y="19" font-size="54">🤢</text>
+      <text y="96" font-size="24" font-weight="700" fill="#1f2440">Jijik</text>
+      <text y="122" font-size="15" fill="#646b8a">Rasa tidak suka / menolak</text>
+    </g>
+  </g>
+</svg>

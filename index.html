@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengurusan Mental dan Emosi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ KEPALA & TAB ============ -->
+  <header class="topbar">
+    <div class="wrap">
+      <a href="#utama" class="brand">
+        <span class="brand-mark">🧠</span>
+        <span class="brand-text">Pendidikan Kesihatan : Pengurusan Mental dan Emosi</span>
+      </a>
+      <nav class="tabs" aria-label="Menu utama">
+        <a href="#utama" data-tab="utama">Utama</a>
+        <a href="#rujukan" data-tab="rujukan">Rujukan</a>
+        <a href="#manual" data-tab="manual">Manual</a>
+        <a href="#bbm" data-tab="bbm">BBM</a>
+        <a href="#nota" data-tab="nota">Nota</a>
+        <a href="#kuiz" data-tab="kuiz">Kuiz</a>
+        <a href="#maklumat" data-tab="maklumat">Maklumat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         UTAMA
+         ===================================================== -->
+    <section class="page" id="utama">
+      <div class="hero">
+        <div class="watermark" aria-hidden="true">MINDA SIHAT</div>
+        <div class="wrap hero-inner">
+          <div class="hero-card">
+            <img src="gambar/hero.svg" alt="Ilustrasi minda dan emosi">
+          </div>
+          <div class="hero-copy">
+            <span class="chip">Pendidikan Kesihatan</span>
+            <h1>Pengurusan Mental dan Emosi</h1>
+            <p>Kenali emosi, fahami stres dan belajar cara mengurusnya dengan sihat melalui nota, BBM interaktif dan kuiz.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <!-- Penyataan masalah (karusel) -->
+        <div class="card panel carousel" id="masalah">
+          <h2 class="title">Penyataan Masalah 🎯</h2>
+          <span class="bar"></span>
+          <div class="slides" id="slides" tabindex="0" aria-label="Penyataan masalah">
+            <div class="slide"><span class="s-ic">📚</span><h3>Tekanan Akademik</h3><p>Ramai murid berdepan tekanan peperiksaan dan kerja sekolah tetapi tidak tahu cara mengurus stres dengan sihat.</p></div>
+            <div class="slide"><span class="s-ic">🤔</span><h3>Kurang Kesedaran Emosi</h3><p>Murid sukar mengenal pasti dan menamakan emosi sendiri, lalu bertindak mengikut perasaan.</p></div>
+            <div class="slide"><span class="s-ic">🙊</span><h3>Stigma Meminta Bantuan</h3><p>Ramai remaja memendam masalah kerana malu atau takut dilabel lemah apabila berjumpa kaunselor.</p></div>
+            <div class="slide"><span class="s-ic">📱</span><h3>Pengaruh Media Sosial</h3><p>Perbandingan diri dan buli siber di media sosial menjejaskan keyakinan diri dan emosi remaja.</p></div>
+            <div class="slide"><span class="s-ic">😴</span><h3>Pembelajaran Pasif</h3><p>Kaedah pengajaran konvensional kurang interaktif dan gagal menarik minat generasi digital.</p></div>
+          </div>
+          <div class="dots" id="dots"></div>
+        </div>
+
+        <!-- Alat pantas -->
+        <div class="quick">
+          <button class="qbtn g1" data-open="mood">🌡️ Termometer Emosi</button>
+          <a class="qbtn g2" href="#pernafasan">🫁 Pernafasan Kotak</a>
+          <a class="qbtn g3" href="#kuiz">📝 Kuiz 20 Soalan</a>
+        </div>
+
+        <!-- Komponen -->
+        <div class="emoji-row" aria-hidden="true">😊 😢 😠 😨</div>
+        <h2 class="title">4 Langkah Urus Emosi</h2>
+        <p class="sub">Asas pengurusan mental dan emosi yang berkesan</p>
+        <div class="grid4">
+          <div class="card comp s-teal"><span class="c-ic">🔍</span><h3>Kenali</h3><b>Recognise</b><p>Sedar dan namakan emosi yang sedang dirasai: “Saya sedang rasa marah.”</p></div>
+          <div class="card comp s-orange"><span class="c-ic">💡</span><h3>Fahami</h3><b>Understand</b><p>Cari punca emosi tersebut dan perhatikan tanda pada badan serta fikiran.</p></div>
+          <div class="card comp s-blue"><span class="c-ic">🧘</span><h3>Kawal</h3><b>Regulate</b><p>Gunakan teknik BERHENTI, pernafasan kotak dan bercakap positif dengan diri.</p></div>
+          <div class="card comp s-green"><span class="c-ic">💬</span><h3>Luahkan</h3><b>Express</b><p>Kongsi perasaan dengan orang dipercayai atau dapatkan bantuan kaunselor.</p></div>
+        </div>
+
+        <!-- Kepentingan -->
+        <div class="tinted">
+          <h2 class="title">Kepentingan Mengurus Emosi ☀️</h2>
+          <p class="sub">Mengapa setiap murid perlu menguasai kemahiran ini</p>
+          <div class="grid4">
+            <div class="card mini-card"><span class="c-ic">🎓</span><h4>Prestasi Akademik</h4><p>Minda tenang membantu fokus dan ingatan.</p></div>
+            <div class="card mini-card"><span class="c-ic">🤝</span><h4>Hubungan Sihat</h4><p>Kurang konflik dengan keluarga dan rakan.</p></div>
+            <div class="card mini-card"><span class="c-ic">❤️</span><h4>Kesihatan Fizikal</h4><p>Stres terkawal melindungi jantung dan tidur.</p></div>
+            <div class="card mini-card"><span class="c-ic">🌱</span><h4>Kesejahteraan Diri</h4><p>Lebih yakin, tabah dan bahagia.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         RUJUKAN (RPH)
+         ===================================================== -->
+    <section class="page" id="rujukan" hidden>
+      <div class="wrap">
+        <h2 class="title big">Rujukan Akademik 📚</h2>
+        <p class="sub">Sumber dan perancangan pengajaran untuk guru</p>
+
+        <div class="grid3">
+          <div class="card ref s-blue">
+            <span class="r-ic">📘</span>
+            <h3>DSKP Pendidikan Kesihatan</h3>
+            <p>Dokumen Standard Kurikulum dan Pentaksiran yang mengandungi standard kandungan dan pembelajaran untuk tajuk kesihatan mental dan emosi.</p>
+            <a class="btn g1 disabled" id="dskpLink" aria-disabled="true">📄 Pautan akan ditambah</a>
+          </div>
+          <div class="card ref s-green">
+            <span class="r-ic">📝</span>
+            <h3>RPH Pengurusan Mental dan Emosi</h3>
+            <p>Rancangan Pengajaran Harian lengkap dengan objektif, aktiviti PdP, PAK21, KBAT dan pentaksiran. Simpan dan sunting banyak RPH.</p>
+            <a class="btn g2" href="#rph-bank">📂 Buka Bank RPH</a>
+          </div>
+          <div class="card ref s-orange">
+            <span class="r-ic">📖</span>
+            <h3>Nota Interaktif</h3>
+            <p>Nota ringkas tentang emosi, stres, tanda-tanda, strategi pengurusan dan tempat mendapatkan bantuan.</p>
+            <a class="btn g3" href="#nota">📖 Buka Nota</a>
+          </div>
+        </div>
+
+        <!-- Bank RPH -->
+        <div id="rph-bank" class="rph-wrap">
+          <h2 class="title">Bank RPH 🗂️</h2>
+          <p class="sub">Pilih RPH dari senarai untuk buka semula, atau tekan RPH Baru. Perubahan disimpan secara automatik.</p>
+
+          <div class="rph-app">
+            <aside class="rph-side card">
+              <button class="btn g1 full" id="rphNew" title="RPH baru berdasarkan templat Pengurusan Mental dan Emosi">＋ RPH Baru (templat)</button>
+              <button class="btn ghost full sm" id="rphBlank">＋ RPH Kosong</button>
+              <input type="search" id="rphSearch" class="rph-search" placeholder="Cari tajuk, kelas, tarikh…">
+              <div id="rphList" class="rph-list"><p class="muted small">Memuatkan…</p></div>
+              <p id="rphWhere" class="muted small rph-where"></p>
+            </aside>
+
+            <div class="rph-main">
+              <div class="rph-toolbar">
+                <span id="rphStatus" class="rph-status">—</span>
+                <div class="rph-actions">
+                  <button class="btn ghost sm" id="rphSave">💾 Simpan</button>
+                  <button class="btn ghost sm" id="rphCopy">⧉ Salin</button>
+                  <button class="btn ghost sm" id="rphDownload">⬇ Muat Turun</button>
+                  <button class="btn ghost sm" id="rphPrint">🖨️ Cetak</button>
+                  <button class="btn ghost sm danger" id="rphDelete">🗑 Padam</button>
+                </div>
+              </div>
+              <div class="rph card" id="rphDoc"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         MANUAL
+         ===================================================== -->
+    <section class="page" id="manual" hidden>
+      <div class="wrap narrow">
+        <h2 class="title big">Penggunaan Manual 📘</h2>
+        <p class="sub">Panduan menggunakan laman web dan bahan bantu mengajar</p>
+
+        <div class="card panel s-teal">
+          <span class="r-ic center">🎬</span>
+          <h3 class="center h3">Video Penggunaan Manual</h3>
+          <!-- Tukar data-src kepada fail video anda (cth: video/manual.mp4) atau pautan YouTube -->
+          <div class="video-slot" data-src="video/manual.mp4" data-label="Video Penggunaan Manual"></div>
+
+          <div class="steps-box">
+            <h4>🎯 Langkah Penggunaan Laman</h4>
+            <div class="phase"><span class="n">1</span><div><b>🏠 Utama</b><p>Baca penyataan masalah, cuba Termometer Emosi dan kenali 4 langkah urus emosi.</p></div></div>
+            <div class="phase"><span class="n">2</span><div><b>📚 Rujukan</b><p>Buka Bank RPH. Tekan RPH Baru, isi setiap ruang (disimpan automatik), Salin untuk kelas lain, dan Muat Turun untuk cetak.</p></div></div>
+            <div class="phase"><span class="n">3</span><div><b>🎬 BBM</b><p>Tonton video BBM, klik gambar infografik untuk paparan besar dan cuba aktiviti pernafasan kotak.</p></div></div>
+            <div class="phase"><span class="n">4</span><div><b>📖 Nota</b><p>Klik setiap tajuk untuk membuka isi nota.</p></div></div>
+            <div class="phase"><span class="n">5</span><div><b>📝 Kuiz</b><p>Masukkan nama, jawab 20 soalan dan semak markah serta penerangan jawapan.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         BBM
+         ===================================================== -->
+    <section class="page" id="bbm" hidden>
+      <div class="wrap">
+        <h2 class="title big">Bahan Bantu Mengajar 🎬</h2>
+        <p class="sub">Video, infografik dan aktiviti interaktif untuk PdP</p>
+
+        <div class="two-col">
+          <div class="card panel s-teal">
+            <h3 class="h3">📺 Video BBM</h3>
+            <!-- Tukar data-src kepada fail video anda (cth: video/bbm.mp4) atau pautan YouTube -->
+            <div class="video-slot" data-src="video/bbm.mp4" data-label="Video BBM"></div>
+          </div>
+          <div class="card panel s-orange">
+            <h3 class="h3">❓ Soalan Semasa Menonton</h3>
+            <ul class="check">
+              <li>Apakah maksud kesihatan mental?</li>
+              <li>Apakah perbezaan antara stres yang baik dan stres yang buruk?</li>
+              <li>Senaraikan dua tanda badan kita sedang stres.</li>
+              <li>Apakah satu cara untuk menenangkan diri yang ditunjukkan dalam video?</li>
+            </ul>
+            <p class="muted small">Bincangkan jawapan bersama pasangan selepas menonton (Think-Pair-Share).</p>
+          </div>
+        </div>
+
+        <h2 class="title">BBM Gambar 🖼️</h2>
+        <p class="sub">Klik gambar untuk paparan besar</p>
+        <div class="gallery">
+          <figure class="g-item" data-full="gambar/1-emosi-asas.svg"><img src="gambar/1-emosi-asas.svg" alt="Enam emosi asas" loading="lazy"><figcaption><b>Gambar 1</b> · Enam Emosi Asas</figcaption></figure>
+          <figure class="g-item" data-full="gambar/2-tanda-stres.svg"><img src="gambar/2-tanda-stres.svg" alt="Tanda-tanda stres" loading="lazy"><figcaption><b>Gambar 2</b> · Tanda-Tanda Stres</figcaption></figure>
+          <figure class="g-item" data-full="gambar/3-teknik-berhenti.svg"><img src="gambar/3-teknik-berhenti.svg" alt="Teknik BERHENTI" loading="lazy"><figcaption><b>Gambar 3</b> · Teknik BERHENTI</figcaption></figure>
+          <figure class="g-item" data-full="gambar/4-pernafasan-kotak.svg"><img src="gambar/4-pernafasan-kotak.svg" alt="Pernafasan kotak" loading="lazy"><figcaption><b>Gambar 4</b> · Pernafasan Kotak</figcaption></figure>
+          <figure class="g-item" data-full="gambar/5-dapatkan-bantuan.svg"><img src="gambar/5-dapatkan-bantuan.svg" alt="Tempat mendapatkan bantuan" loading="lazy"><figcaption><b>Gambar 5</b> · Dapatkan Bantuan</figcaption></figure>
+          <div class="g-item breathe-card" id="pernafasan">
+            <h3>🫁 Cuba Sekarang: Pernafasan Kotak</h3>
+            <div class="breathe-box"><div class="breathe-dot"></div><div class="breathe-text" id="breatheText">Sedia?</div></div>
+            <button class="btn g1" id="breatheBtn">Mula</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         NOTA
+         ===================================================== -->
+    <section class="page" id="nota" hidden>
+      <div class="wrap narrow">
+        <h2 class="title big">Nota Interaktif 📖</h2>
+        <p class="sub">Klik setiap tajuk untuk membuka nota</p>
+
+        <div class="accordion">
+          <details open>
+            <summary><span class="a-ic">🧠</span>Maksud Kesihatan Mental dan Emosi</summary>
+            <div class="acc-body">
+              <p><b>Kesihatan mental</b> ialah keadaan sejahtera apabila seseorang sedar akan kebolehan dirinya, boleh menghadapi tekanan hidup yang biasa, boleh belajar atau bekerja dengan baik, dan boleh menyumbang kepada masyarakat.</p>
+              <p><b>Emosi</b> ialah perasaan atau reaksi semula jadi seseorang terhadap sesuatu situasi, contohnya gembira, sedih, marah dan takut.</p>
+              <div class="callout">💡 Sihat mental <b>bukan</b> bermaksud sentiasa gembira. Semua emosi adalah normal. Yang penting ialah cara kita mengurusnya.</div>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">🎭</span>Jenis-Jenis Emosi</summary>
+            <div class="acc-body">
+              <div class="pill-row">
+                <div class="pill good"><b>Emosi positif</b><br>gembira, tenang, bersyukur, bangga, teruja, sayang</div>
+                <div class="pill bad"><b>Emosi negatif</b><br>sedih, marah, takut, kecewa, cemburu, bimbang</div>
+              </div>
+              <p>Emosi negatif bukan “buruk”. Ia memberi isyarat bahawa ada sesuatu yang perlu diberi perhatian. Contohnya, rasa takut membuatkan kita lebih berhati-hati.</p>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">⚡</span>Stres: Maksud dan Jenis</summary>
+            <div class="acc-body">
+              <p><b>Stres</b> ialah tindak balas badan dan minda apabila kita berdepan cabaran atau tekanan.</p>
+              <table class="simple">
+                <tr><th>Eustres (stres positif)</th><th>Distres (stres negatif)</th></tr>
+                <tr><td>Memberi motivasi dan tenaga</td><td>Membuatkan kita rasa terbeban</td></tr>
+                <tr><td>Jangka pendek</td><td>Berpanjangan</td></tr>
+                <tr><td>Cth: semangat sebelum pertandingan</td><td>Cth: risau berterusan hingga tidak boleh tidur</td></tr>
+              </table>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">🌀</span>Punca Stres dalam Kalangan Remaja</summary>
+            <div class="acc-body">
+              <ul class="check">
+                <li>Tekanan akademik dan peperiksaan</li>
+                <li>Konflik dengan keluarga atau rakan</li>
+                <li>Buli (bersemuka atau siber)</li>
+                <li>Perubahan fizikal semasa akil baligh</li>
+                <li>Masalah kewangan keluarga</li>
+                <li>Perbandingan diri di media sosial</li>
+                <li>Pengurusan masa yang lemah</li>
+              </ul>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">🚨</span>Tanda-Tanda Stres</summary>
+            <div class="acc-body">
+              <div class="three">
+                <div><h4>🫀 Fizikal</h4><p>Sakit kepala, jantung berdebar, sakit perut, otot tegang, sukar tidur, cepat letih.</p></div>
+                <div><h4>💭 Emosi</h4><p>Mudah marah, cemas, sedih, rasa tidak berdaya, sukar menumpukan perhatian.</p></div>
+                <div><h4>🚶 Tingkah laku</h4><p>Menyendiri, makan terlalu banyak atau sedikit, ponteng sekolah, menangguh kerja.</p></div>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">🛠️</span>Strategi Mengurus Emosi dan Stres</summary>
+            <div class="acc-body">
+              <ol class="steps">
+                <li><b>Kenal pasti emosi</b> — namakan perasaan: “Saya sedang rasa marah.”</li>
+                <li><b>Teknik BERHENTI</b> — Berhenti seketika, tarik nafas, perhati perasaan, teruskan dengan bijak.</li>
+                <li><b>Pernafasan kotak</b> — tarik nafas 4 saat, tahan 4 saat, hembus 4 saat, tahan 4 saat.</li>
+                <li><b>Bercakap positif dengan diri</b> — “Saya boleh cuba lagi.”</li>
+                <li><b>Bersenam &amp; bergerak</b> — sekurang-kurangnya 60 minit aktiviti fizikal setiap hari untuk remaja.</li>
+                <li><b>Tidur cukup</b> — remaja memerlukan 8–10 jam tidur setiap malam.</li>
+                <li><b>Urus masa</b> — buat jadual dan senarai keutamaan.</li>
+                <li><b>Luahkan perasaan</b> — bercakap dengan orang dipercayai atau menulis jurnal.</li>
+                <li><b>Amalan kerohanian &amp; hobi</b> — beribadat, melukis, muzik, berkebun.</li>
+              </ol>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">⚖️</span>Daya Tindak Sihat vs Tidak Sihat</summary>
+            <div class="acc-body">
+              <div class="pill-row">
+                <div class="pill good"><b>✔ Sihat</b><br>bersenam, berbincang, menulis jurnal, berehat, mendapatkan nasihat</div>
+                <div class="pill bad"><b>✘ Tidak sihat</b><br>merokok/vape, memendam perasaan, bergaduh, ponteng, mencederakan diri</div>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">💞</span>Kecerdasan Emosi dan Empati</summary>
+            <div class="acc-body">
+              <p><b>Kecerdasan emosi (EQ)</b> ialah keupayaan untuk mengenal, memahami dan mengawal emosi diri serta memahami emosi orang lain.</p>
+              <p><b>Empati</b> ialah kebolehan meletakkan diri di tempat orang lain dan memahami perasaan mereka.</p>
+              <p>Cara membantu rakan: dengar tanpa menghakimi, tunjukkan prihatin, jangan memperlekeh perasaannya, dan galakkan dia berjumpa orang dewasa yang dipercayai.</p>
+            </div>
+          </details>
+          <details>
+            <summary><span class="a-ic">📞</span>Dapatkan Bantuan</summary>
+            <div class="acc-body">
+              <p>Meminta bantuan ialah tanda <b>kekuatan</b>, bukan kelemahan. Dapatkan bantuan jika perasaan sedih, cemas atau marah berlarutan lebih dua minggu atau mengganggu kehidupan harian.</p>
+              <ul class="check">
+                <li>Ibu bapa atau penjaga</li>
+                <li>Guru kaunseling / guru yang dipercayai</li>
+                <li>Talian Kasih: <b>15999</b> (WhatsApp 019-261 5999)</li>
+                <li>Talian HEAL (KKM): <b>15555</b></li>
+                <li>Befrienders KL: <b>03-7627 2929</b></li>
+              </ul>
+              <p class="muted small">Sila sahkan nombor talian dengan sumber rasmi sebelum digunakan dalam bahan cetakan.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         KUIZ
+         ===================================================== -->
+    <section class="page" id="kuiz" hidden>
+      <div class="wrap narrow">
+        <h2 class="title big">Kuiz Minda Sihat 🧩</h2>
+        <p class="sub">Uji pemahaman anda tentang Pengurusan Mental dan Emosi</p>
+
+        <div class="card quiz panel s-teal" id="quiz">
+          <div id="qStart" class="q-screen">
+            <div class="q-hero">🎮</div>
+            <h3>Kuiz Interaktif: 20 Soalan</h3>
+            <p class="muted">Penerangan akan dipaparkan selepas setiap jawapan.</p>
+            <input type="text" id="qName" placeholder="Masukkan nama anda" maxlength="40">
+            <button class="btn g1" id="qStartBtn">🚀 Mula Kuiz</button>
+          </div>
+
+          <div id="qPlay" class="q-screen hidden">
+            <div class="q-top"><span id="qCount">Soalan 1 / 20</span><span id="qScoreLive">Markah: 0</span></div>
+            <div class="progress"><div id="qBar"></div></div>
+            <h3 id="qText"></h3>
+            <div id="qOptions" class="options"></div>
+            <div id="qFeedback" class="feedback hidden"></div>
+            <button class="btn g1 hidden" id="qNext">Seterusnya →</button>
+          </div>
+
+          <div id="qResult" class="q-screen hidden">
+            <div class="ring"><span id="rScore">0</span><small>/20</small></div>
+            <h3 id="rTitle"></h3>
+            <p id="rMsg" class="muted"></p>
+            <div class="btn-row">
+              <button class="btn g1" id="qRetry">Cuba Lagi</button>
+              <button class="btn ghost" id="qReviewBtn">Semak Jawapan</button>
+            </div>
+            <div id="qReview" class="review hidden"></div>
+          </div>
+        </div>
+
+        <div class="grid4 tips">
+          <div class="card mini-card tint"><span class="c-ic">💡</span><h4>Tip Pembelajaran</h4><p>Baca setiap soalan dengan teliti sebelum menjawab.</p></div>
+          <div class="card mini-card tint"><span class="c-ic">🎯</span><h4>Fokus</h4><p>Ingat 4 langkah: Kenali, Fahami, Kawal, Luahkan.</p></div>
+          <div class="card mini-card tint"><span class="c-ic">📖</span><h4>Rujuk Nota</h4><p>Semak nota jika tidak pasti tentang sesuatu konsep.</p></div>
+          <div class="card mini-card tint"><span class="c-ic">🏆</span><h4>Raih Markah</h4><p>Sasarkan sekurang-kurangnya 15/20.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         MAKLUMAT
+         ===================================================== -->
+    <section class="page" id="maklumat" hidden>
+      <div class="wrap">
+        <h2 class="title big">Maklumat Projek 👥</h2>
+        <p class="sub">Pembimbing dan pelajar yang terlibat dalam projek ini</p>
+
+        <div class="card person lead s-teal">
+          <div class="avatar">👩‍🏫</div>
+          <h3>Nama Pensyarah</h3>
+          <p class="role">🎓 Pensyarah Pembimbing</p>
+        </div>
+
+        <h2 class="title">Pelajar 🎓</h2>
+        <span class="bar"></span>
+        <div class="grid3">
+          <div class="card person s-teal"><div class="avatar">🧑‍🎓</div><h3>Nama Pelajar 1</h3><p class="role">No. Matrik</p></div>
+          <div class="card person s-orange"><div class="avatar">🧑‍🎓</div><h3>Nama Pelajar 2</h3><p class="role">No. Matrik</p></div>
+          <div class="card person s-blue"><div class="avatar">🧑‍🎓</div><h3>Nama Pelajar 3</h3><p class="role">No. Matrik</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="f-brand"><span class="brand-mark sm">🧠</span> Minda Sihat</p>
+      <p class="muted small">© 2026 Pengurusan Mental dan Emosi. Dicipta dengan 💚 untuk pendidikan Malaysia.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox gambar -->
+  <div class="lightbox hidden" id="lightbox">
+    <button class="lb-close" aria-label="Tutup">✕</button>
+    <img id="lbImg" alt="">
+  </div>
+
+  <!-- Termometer Emosi -->
+  <div class="modal hidden" id="moodModal">
+    <div class="modal-box wide">
+      <button class="lb-close in" data-close aria-label="Tutup">✕</button>
+      <h3>🌡️ Termometer Emosi</h3>
+      <p class="muted">Bagaimana perasaan anda sekarang?</p>
+      <div class="moods" id="moods"></div>
+      <div class="mood-tip hidden" id="moodTip"></div>
+      <p class="muted small">Ini aktiviti refleksi diri, bukan ujian diagnosis.</p>
+    </div>
+  </div>
+
+  <!-- Dialog sahkan padam RPH -->
+  <div class="modal hidden" id="rphModal">
+    <div class="modal-box">
+      <h3>Padam RPH ini?</h3>
+      <p id="rphModalText" class="muted"></p>
+      <div class="btn-row">
+        <button class="btn ghost" id="rphModalNo">Batal</button>
+        <button class="btn danger-bg" id="rphModalYes">Padam</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="rph.js"></script>
+</body>
+</html>

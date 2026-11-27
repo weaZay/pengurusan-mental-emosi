@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6f5fb"/><stop offset="1" stop-color="#d4eef3"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16a9cc"/><stop offset="1" stop-color="#1fc08e"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8fab"/><stop offset="1" stop-color="#f0547c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="560" fill="url(#sky)"/>
+  <!-- bukit lembut -->
+  <path d="M0 470 C160 410 300 450 420 430 C560 405 680 440 800 410 L800 560 L0 560 Z" fill="#bfe6dc"/>
+  <path d="M0 505 C180 470 330 500 470 485 C610 470 700 495 800 480 L800 560 L0 560 Z" fill="#a6dccd"/>
+
+  <!-- cahaya belakang -->
+  <circle cx="400" cy="250" r="230" fill="url(#glow)"/>
+  <circle cx="400" cy="250" r="190" fill="none" stroke="#9fd8e6" stroke-width="3" stroke-dasharray="4 12"/>
+
+  <!-- kepala (profil menghadap kanan) -->
+  <path d="M330 470 L330 405 C275 388 248 336 252 274 C258 182 330 120 418 122 C506 124 566 186 570 262
+           C571 284 584 298 596 318 C604 332 597 340 584 343 L580 372 C578 396 560 406 535 401 L512 398 L512 470 Z"
+        fill="url(#head)"/>
+  <path d="M330 470 L330 405 C275 388 248 336 252 274 C255 222 280 178 320 150 C300 190 292 240 300 290 C310 350 345 395 400 420 L400 470 Z"
+        fill="#000" opacity=".08"/>
+
+  <!-- jantung di dalam kepala -->
+  <path d="M415 330 C360 292 345 255 360 228 C375 202 410 205 415 232 C420 205 455 202 470 228 C485 255 470 292 415 330 Z"
+        fill="url(#heart)" stroke="#fff" stroke-width="5"/>
+  <!-- daun tumbuh (pertumbuhan) -->
+  <path d="M415 232 C415 200 418 178 430 160" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M430 160 C450 140 480 142 488 150 C478 172 452 176 430 160 Z" fill="#c9f2a2" stroke="#fff" stroke-width="3"/>
+  <path d="M424 178 C404 160 380 164 374 172 C386 190 408 192 424 178 Z" fill="#a5e67c" stroke="#fff" stroke-width="3"/>
+
+  <!-- gelembung emosi -->
+  <g>
+    <circle cx="170" cy="150" r="46" fill="#fff"/><circle cx="170" cy="150" r="46" fill="none" stroke="#ffd166" stroke-width="5"/>
+    <text x="170" y="166" text-anchor="middle" font-size="46">😊</text>
+  </g>
+  <g>
+    <circle cx="640" cy="130" r="40" fill="#fff"/><circle cx="640" cy="130" r="40" fill="none" stroke="#7fb8f0" stroke-width="5"/>
+    <text x="640" y="145" text-anchor="middle" font-size="40">😢</text>
+  </g>
+  <g>
+    <circle cx="125" cy="330" r="38" fill="#fff"/><circle cx="125" cy="330" r="38" fill="none" stroke="#f59a8b" stroke-width="5"/>
+    <text x="125" y="344" text-anchor="middle" font-size="38">😠</text>
+  </g>
+  <g>
+    <circle cx="690" cy="300" r="42" fill="#fff"/><circle cx="690" cy="300" r="42" fill="none" stroke="#b9a6f5" stroke-width="5"/>
+    <text x="690" y="315" text-anchor="middle" font-size="42">😌</text>
+  </g>
+
+  <!-- kilauan -->
+  <g fill="#ffc94d">
+    <path d="M260 90 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 z"/>
+    <path d="M560 70 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 z"/>
+    <path d="M600 420 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 z"/>
+  </g>
+  <g fill="#fff" opacity=".9">
+    <circle cx="220" cy="230" r="5"/><circle cx="590" cy="220" r="6"/><circle cx="250" cy="420" r="4"/><circle cx="560" cy="470" r="5"/>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b5bcd3"/>
+    </marker>
+  </defs>
+  <rect width="800" height="600" fill="#f7f8fc"/>
+  <text x="400" y="62" text-anchor="middle" font-size="38" font-weight="800" fill="#1f2440">Teknik BERHENTI</text>
+  <text x="400" y="96" text-anchor="middle" font-size="18" fill="#646b8a">Gunakan apabila emosi memuncak — marah, cemas atau kecewa</text>
+
+  <!-- Langkah 1 -->
+  <g transform="translate(60,140)">
+    <rect width="300" height="180" rx="22" fill="#fff" stroke="#e1e5f0" stroke-width="2"/>
+    <circle cx="52" cy="52" r="30" fill="#f28c6b"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">1</text>
+    <text x="96" y="62" font-size="26" font-weight="800" fill="#1f2440">✋ Berhenti</text>
+    <text x="28" y="118" font-size="18" fill="#646b8a">Hentikan apa yang sedang</text>
+    <text x="28" y="144" font-size="18" fill="#646b8a">dibuat. Jangan bertindak dulu.</text>
+  </g>
+  <!-- Langkah 2 -->
+  <g transform="translate(440,140)">
+    <rect width="300" height="180" rx="22" fill="#fff" stroke="#e1e5f0" stroke-width="2"/>
+    <circle cx="52" cy="52" r="30" fill="#7b6cf6"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">2</text>
+    <text x="96" y="62" font-size="26" font-weight="800" fill="#1f2440">🌬️ Tarik Nafas</text>
+    <text x="28" y="118" font-size="18" fill="#646b8a">Tarik nafas dalam-dalam</text>
+    <text x="28" y="144" font-size="18" fill="#646b8a">perlahan-lahan 3 kali.</text>
+  </g>
+  <!-- Langkah 3 -->
+  <g transform="translate(440,380)">
+    <rect width="300" height="180" rx="22" fill="#fff" stroke="#e1e5f0" stroke-width="2"/>
+    <circle cx="52" cy="52" r="30" fill="#2a9d8f"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">3</text>
+    <text x="96" y="62" font-size="26" font-weight="800" fill="#1f2440">👀 Perhati</text>
+    <text x="28" y="118" font-size="18" fill="#646b8a">Apa yang saya rasa? Kenapa?</text>
+    <text x="28" y="144" font-size="18" fill="#646b8a">Namakan emosi tersebut.</text>
+  </g>
+  <!-- Langkah 4 -->
+  <g transform="translate(60,380)">
+    <rect width="300" height="180" rx="22" fill="#fff" stroke="#e1e5f0" stroke-width="2"/>
+    <circle cx="52" cy="52" r="30" fill="#e9b949"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">4</text>
+    <text x="96" y="62" font-size="26" font-weight="800" fill="#1f2440">✅ Teruskan</text>
+    <text x="28" y="118" font-size="18" fill="#646b8a">Pilih tindakan yang bijak</text>
+    <text x="28" y="144" font-size="18" fill="#646b8a">dan tidak menyakiti sesiapa.</text>
+  </g>
+
+  <!-- Anak panah -->
+  <g stroke="#b5bcd3" stroke-width="4" fill="none" marker-end="url(#arr)">
+    <line x1="370" y1="230" x2="428" y2="230"/>
+    <line x1="590" y1="330" x2="590" y2="368"/>
+    <line x1="430" y1="470" x2="372" y2="470"/>
+  </g>
+</svg>

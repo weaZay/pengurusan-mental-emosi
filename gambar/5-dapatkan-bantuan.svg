@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="600" fill="#f7f8fc"/>
+  <text x="400" y="62" text-anchor="middle" font-size="38" font-weight="800" fill="#1f2440">Anda Tidak Keseorangan</text>
+  <text x="400" y="96" text-anchor="middle" font-size="18" fill="#646b8a">Meminta bantuan ialah tanda kekuatan, bukan kelemahan</text>
+
+  <!-- Pusat -->
+  <circle cx="400" cy="330" r="86" fill="url(#g)"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a9d8f"/><stop offset="1" stop-color="#7b6cf6"/>
+    </linearGradient>
+  </defs>
+  <text x="400" y="322" text-anchor="middle" font-size="48">💚</text>
+  <text x="400" y="362" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">SAYA</text>
+
+  <g stroke="#c9cfe3" stroke-width="3" stroke-dasharray="6 6">
+    <line x1="400" y1="244" x2="400" y2="200"/>
+    <line x1="322" y1="300" x2="250" y2="270"/>
+    <line x1="478" y1="300" x2="550" y2="270"/>
+    <line x1="340" y1="395" x2="270" y2="440"/>
+    <line x1="460" y1="395" x2="530" y2="440"/>
+  </g>
+
+  <g text-anchor="middle">
+    <g transform="translate(400,160)">
+      <rect x="-120" y="-44" width="240" height="84" rx="18" fill="#fff" stroke="#e1e5f0" stroke-width="2"/>
+      <text y="-6" font-size="22" font-weight="800" fill="#1f2440">👨‍👩‍👧 Ibu Bapa</text>
+      <text y="22" font-size="16" fill="#646b8a">atau penjaga</text>
+    </g>
+    <g transform="translate(160,250)">
+      <rect x="-130" y="-44" width="260" height="84" rx="18" fill="#fff" stroke="#e1e5f0" stroke-width="2"/>
+      <text y="-6" font-size="22" font-weight="800" fill="#1f2440">🧑‍🏫 Guru Kaunseling</text>
+      <text y="22" font-size="16" fill="#646b8a">di sekolah</text>
+    </g>
+    <g transform="translate(640,250)">
+      <rect x="-130" y="-44" width="260" height="84" rx="18" fill="#fff" stroke="#e1e5f0" stroke-width="2"/>
+      <text y="-6" font-size="22" font-weight="800" fill="#1f2440">🤝 Rakan Dipercayai</text>
+      <text y="22" font-size="16" fill="#646b8a">dengar &amp; sokong</text>
+    </g>
+    <g transform="translate(200,480)">
+      <rect x="-140" y="-44" width="280" height="84" rx="18" fill="#fff" stroke="#f28c6b" stroke-width="2"/>
+      <text y="-6" font-size="22" font-weight="800" fill="#1f2440">📞 Talian Kasih</text>
+      <text y="24" font-size="22" font-weight="800" fill="#f28c6b">15999</text>
+    </g>
+    <g transform="translate(600,480)">
+      <rect x="-140" y="-44" width="280" height="84" rx="18" fill="#fff" stroke="#7b6cf6" stroke-width="2"/>
+      <text y="-6" font-size="22" font-weight="800" fill="#1f2440">📞 Talian HEAL</text>
+      <text y="24" font-size="22" font-weight="800" fill="#7b6cf6">15555</text>
+    </g>
+  </g>
+</svg>

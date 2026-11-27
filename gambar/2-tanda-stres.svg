@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="600" fill="#f7f8fc"/>
+  <text x="400" y="62" text-anchor="middle" font-size="38" font-weight="800" fill="#1f2440">Tanda-Tanda Stres</text>
+  <text x="400" y="96" text-anchor="middle" font-size="18" fill="#646b8a">Kenali isyarat badan, perasaan dan tingkah laku</text>
+
+  <!-- Kolum 1 -->
+  <g transform="translate(40,130)">
+    <rect width="226" height="430" rx="22" fill="#fff" stroke="#f28c6b" stroke-width="3"/>
+    <rect width="226" height="86" rx="22" fill="#f28c6b"/><rect y="60" width="226" height="26" fill="#f28c6b"/>
+    <text x="113" y="56" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">🫀 Fizikal</text>
+    <g font-size="18" fill="#1f2440">
+      <text x="24" y="134">• Sakit kepala</text>
+      <text x="24" y="180">• Jantung berdebar</text>
+      <text x="24" y="226">• Sakit perut</text>
+      <text x="24" y="272">• Otot tegang</text>
+      <text x="24" y="318">• Sukar tidur</text>
+      <text x="24" y="364">• Cepat letih</text>
+    </g>
+  </g>
+  <!-- Kolum 2 -->
+  <g transform="translate(287,130)">
+    <rect width="226" height="430" rx="22" fill="#fff" stroke="#7b6cf6" stroke-width="3"/>
+    <rect width="226" height="86" rx="22" fill="#7b6cf6"/><rect y="60" width="226" height="26" fill="#7b6cf6"/>
+    <text x="113" y="56" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">💭 Emosi</text>
+    <g font-size="18" fill="#1f2440">
+      <text x="24" y="134">• Mudah marah</text>
+      <text x="24" y="180">• Cemas / risau</text>
+      <text x="24" y="226">• Sedih</text>
+      <text x="24" y="272">• Rasa tidak berdaya</text>
+      <text x="24" y="318">• Sukar fokus</text>
+      <text x="24" y="364">• Rasa tertekan</text>
+    </g>
+  </g>
+  <!-- Kolum 3 -->
+  <g transform="translate(534,130)">
+    <rect width="226" height="430" rx="22" fill="#fff" stroke="#2a9d8f" stroke-width="3"/>
+    <rect width="226" height="86" rx="22" fill="#2a9d8f"/><rect y="60" width="226" height="26" fill="#2a9d8f"/>
+    <text x="113" y="56" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">🚶 Tingkah Laku</text>
+    <g font-size="18" fill="#1f2440">
+      <text x="24" y="134">• Menyendiri</text>
+      <text x="24" y="180">• Selera makan</text>
+      <text x="38" y="204">berubah</text>
+      <text x="24" y="250">• Ponteng sekolah</text>
+      <text x="24" y="296">• Menangguh kerja</text>
+      <text x="24" y="342">• Mudah bergaduh</text>
+    </g>
+  </g>
+</svg>

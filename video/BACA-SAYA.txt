@@ -1,0 +1,10 @@
+Letakkan fail video anda dalam folder ini dengan nama:
+
+  manual.mp4  -> Video Penggunaan Manual
+  bbm.mp4     -> Video BBM
+
+Laman web akan memaparkannya secara automatik.
+
+Mahu guna pautan YouTube? Buka index.html, cari data-src="video/manual.mp4"
+(atau data-src="video/bbm.mp4") dan tukar kepada pautan YouTube, contoh:
+  data-src="https://www.youtube.com/watch?v=XXXXXXXXXXX"
